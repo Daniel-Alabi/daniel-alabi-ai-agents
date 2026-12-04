@@ -3,13 +3,18 @@
 A complete Retrieval-Augmented Generation pipeline in one readable file,
 hand-rolled (no LangChain / FAISS) so every stage is visible.
 
-## Run
+## Run retrieval locally
+
+From the repository root, use a Python virtual environment and run:
+
 ```bash
-pip install -r requirements.txt
-export ANTHROPIC_API_KEY=sk-...   # optional; without it you see the retrieved context
+python -m pip install numpy sentence-transformers
 python minimal_rag.py
 ```
-The first run downloads a ~90 MB embedding model (all-MiniLM-L6-v2) once.
+
+The first run downloads the `all-MiniLM-L6-v2` embedding model. Leave `ANTHROPIC_API_KEY` unset to print the ranked chunks and the source-labeled context for each of the three built-in questions. The first question asks how efficient solar panels are and what happens at night. Look for the `solar` source and compare its passage with the question.
+
+For generated answers, install the optional client with `python -m pip install anthropic`, set `ANTHROPIC_API_KEY` in your environment, and rerun the script. This mode sends the question and retrieved text to the model API.
 
 ## The pattern
 **Indexing (once):** documents -> chunk -> embed -> store
