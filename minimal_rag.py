@@ -17,9 +17,8 @@ mechanics are fully visible. The one-line production swap for each stage is
 noted in its comment.
 
 Run:
-    pip install -r requirements.txt
-    export ANTHROPIC_API_KEY=sk-...   # optional: without it you get the
-                                      # retrieved context instead of a generated answer
+    python -m pip install numpy sentence-transformers
+    # Optional generation: install anthropic and set ANTHROPIC_API_KEY.
     python minimal_rag.py
 """
 
