@@ -4,7 +4,7 @@ Portfolio demos, experiments, and supporting material for engineering, energy, i
 
 ## Hiring-manager review path
 
-1. **[SCADA Historian Analyst](scada-historian-agent.html):** load the built-in demo, inspect anomaly detection/correlation, and export a report. Analysis runs locally without a model API key.
+1. **SCADA Historian Analyst** · [Open demo](https://daniel-alabi.github.io/daniel-alabi-ai-agents/scada-historian-agent.html) · [View source](scada-historian-agent.html). To try it, load the built-in demo, inspect anomaly detection/correlation, and export a report. Analysis runs locally without a model API key.
 2. **Retrieval:** compare browser [BM25 and citation rendering](rag-citation-agent.html) with Python [embeddings, retrieval, and prompt construction](minimal_rag.py).
 3. **Domain design:** read the structured report prompt in the [NDT component](ndt-report-agent.jsx), then inspect the simulated [BESS dashboard](bess_dispatch_trading_platform.html).
 
@@ -50,7 +50,7 @@ Portfolio demos, experiments, and supporting material for engineering, energy, i
 
 ## Opening and running
 
-- Links open GitHub source. Download HTML demos and open locally or serve over HTTP. Some expect host theme variables; CDN libraries need network access.
+- The SCADA **Open demo** link launches the hosted application. Relative file links open GitHub source. Download HTML demos and open locally or serve over HTTP. Some expect host theme variables; CDN libraries need network access.
 - JSX needs a React host; the root has no shared package manifest/build command. Several model calls lack authentication wiring and need an authenticated integration or proxy.
-- For `minimal_rag.py`, install `numpy` and `sentence-transformers`; first run downloads the embedding model. Generation additionally needs `anthropic` and `ANTHROPIC_API_KEY`. The notes reference a root `requirements.txt` that is absent.
+- For `minimal_rag.py`, install `numpy` and `sentence-transformers`; first run downloads the embedding model. Generation additionally needs `anthropic` and `ANTHROPIC_API_KEY`. See the [standalone setup guide](minimal_rag_README.md).
 - Extract archives and follow their enclosed setup notes. CodeForge and Lookout also contain inner ZIPs. Archive builds and authenticated API paths were not exercised for this index.
